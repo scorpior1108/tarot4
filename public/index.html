@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>塔罗牌运势推演</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>塔罗牌运势推演</h1>
+            <p class="subtitle">选择三张塔罗牌，探索内心的答案</p>
+        </header>
+
+        <main>
+            <!-- 问题输入区域 -->
+            <section class="question-section">
+                <div class="question-container">
+                    <label for="question">请输入您的问题：</label>
+                    <textarea 
+                        id="question" 
+                        placeholder="例如：我的事业发展前景如何？我该如何处理这段关系？"
+                        rows="3"
+                    ></textarea>
+                </div>
+            </section>
+
+            <!-- 卡牌选择区域 -->
+            <section class="cards-section">
+                <h2>请选择三张塔罗牌</h2>
+                <div class="cards-grid" id="cardsGrid">
+                    <!-- 卡牌将通过JavaScript动态生成 -->
+                </div>
+                <div class="selection-info">
+                    <p>已选择：<span id="selectedCount">0</span>/3 张牌</p>
+                </div>
+            </section>
+
+            <!-- 已选择的卡牌展示区域 -->
+            <section class="selected-cards-section" id="selectedCardsSection" style="display: none;">
+                <h2>您选择的塔罗牌</h2>
+                <div class="selected-cards" id="selectedCards">
+                    <!-- 已选择的卡牌将在这里显示 -->
+                </div>
+            </section>
+
+            <!-- 推演按钮 -->
+            <section class="action-section">
+                <button id="interpretBtn" class="interpret-btn" disabled>
+                    开始推演
+                </button>
+                <button id="resetBtn" class="reset-btn">
+                    重新选择
+                </button>
+            </section>
+
+            <!-- 推演结果区域 -->
+            <section class="result-section" id="resultSection" style="display: none;">
+                <h2>运势推演结果</h2>
+                <div class="result-content" id="resultContent">
+                    <!-- 推演结果将在这里显示 -->
+                </div>
+            </section>
+
+            <!-- 加载状态 -->
+            <div class="loading" id="loading" style="display: none;">
+                <div class="loading-spinner"></div>
+                <p>AI正在为您解读塔罗牌的奥秘...</p>
+            </div>
+        </main>
+
+        <footer>
+            <p>© 2025 塔罗牌运势推演服务 | 仅供娱乐参考</p>
+        </footer>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
